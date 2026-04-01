@@ -11,8 +11,19 @@ Welcome to the GameAssests wiki!
 
 
 ## Requirements
-
+   
 - An Animated Lid
+    - Wooden Texture with Dark Grey metal Ends
+    - Rigging In order to Open/Close it
+    - Interactable Latch
+- Vintage-Styled 
+    - Dark Wooden Texture with rugged metal Edges
+    - Interior Scrathed and Weatherd
+    - Extreme Creeking Sound Effects
+    -                                                                                                                        
+
+
+
 
 
 - Navigation Bar
