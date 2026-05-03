@@ -1,6 +1,6 @@
 | **👍 MUSTS** | 🤌 **SHOULDS** | 🤞 **COULDS** |
 |:---------:|:-----------:|:----------:|
 | A Chest Lid    |  Add A Latch   |  Add items inside the chest|
-| A Base Model   |  Rig the chest |  A key for unlocking the chest |
-| Detailing (vintaged style Wooden textures)| Animate chest | further texturing for Weatherd apperance eg scrapes, dust, dents |   
+| A Base Model   |  Add wooden texture |  A key for unlocking the chest |
+| Rig the chest| Animate chest |  texturing for Weatherd apperance eg scrapes, dust, dents |   
 
